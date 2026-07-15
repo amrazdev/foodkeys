@@ -141,20 +141,6 @@ export default function Hero({ darkMode, onContactClick, onExploreMenuClick }: H
           className="w-full h-full object-cover rounded-full"
         />
       </div>
-
-      {/* Floating Scroll Down Arrow */}
-      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center space-y-1 opacity-70">
-        <span className={`font-display text-[8px] uppercase tracking-[0.3em] ${darkMode ? 'text-luxury-gold' : 'text-luxury-teal'
-          }`}>
-          Scroll to explore
-        </span>
-        <motion.div
-          animate={{ y: [0, 6, 0] }}
-          transition={{ repeat: Infinity, duration: 1.5, ease: 'easeInOut' }}
-        >
-          <ChevronDown className={`w-4 h-4 ${darkMode ? 'text-luxury-gold' : 'text-luxury-teal'}`} />
-        </motion.div>
-      </div>
     </section>
   );
 }
