@@ -51,12 +51,12 @@ export default function Footer({ darkMode, onNavigate }: FooterProps) {
                 <MapPin className="w-4 h-4 stroke-[1.5]" />
               </div>
               <div className="space-y-1">
-                <span className="font-display text-[9px] uppercase tracking-widest text-luxury-gold font-semibold block">Address</span>
+                <span className="font-display uppercase tracking-widest text-luxury-gold font-semibold block">Address</span>
                 <a 
                   href="https://maps.google.com/?q=Foodkeys+Restaurant+Koduvally"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-luxury-gold transition-colors duration-300 leading-relaxed text-xs block"
+                  className="hover:text-luxury-gold transition-colors duration-300 leading-relaxed block"
                 >
                   9W85+6QW, Palakkutty,<br />
                   Koduvally, Kerala 673572
@@ -70,10 +70,10 @@ export default function Footer({ darkMode, onNavigate }: FooterProps) {
                 <Phone className="w-4 h-4 stroke-[1.5]" />
               </div>
               <div className="space-y-1">
-                <span className="font-display text-[9px] uppercase tracking-widest text-luxury-gold font-semibold block">Contact us</span>
+                <span className="font-display ppercase tracking-widest text-luxury-gold font-semibold block">Contact us</span>
                 <a 
                   href="mailto:info@foodkeys.in" 
-                  className="hover:text-luxury-gold transition-colors duration-300 text-xs block"
+                  className="hover:text-luxury-gold transition-colors duration-300 block"
                 >
                   info@foodkeys.in
                 </a>
