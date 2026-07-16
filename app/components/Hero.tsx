@@ -130,7 +130,7 @@ export default function Hero({ darkMode, onContactClick, onExploreMenuClick }: H
       {/* Parallax Floating Gourmet Food Plate */}
       <div
         ref={plateRef}
-        className="absolute bottom-[-200px] sm:bottom-[-280px] md:bottom-[-360px] lg:bottom-[-440px] left-1/2 -translate-x-1/2 w-[320px] sm:w-[440px] md:w-[560px] lg:w-[680px] aspect-square z-20 pointer-events-none select-none filter drop-shadow-[0_30px_60px_rgba(0,0,0,0.8)]"
+        className="absolute bottom-[-240px] sm:bottom-[-280px] md:bottom-[-360px] lg:bottom-[-440px] left-1/2 -translate-x-1/2 w-[400px] sm:w-[440px] md:w-[560px] lg:w-[680px] aspect-square z-20 pointer-events-none select-none filter drop-shadow-[0_30px_60px_rgba(0,0,0,0.8)]"
       >
         <motion.img
           initial={{ scale: 0.6, rotate: -60, opacity: 0 }}
